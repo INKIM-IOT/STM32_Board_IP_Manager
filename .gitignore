@@ -1,0 +1,58 @@
+# -----------------------------
+# OS / Editor
+# -----------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# VS Code: keep shared config only
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/c_cpp_properties.json
+
+# -----------------------------
+# Generic C/C++ build artifacts
+# -----------------------------
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.out
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.su
+*.d
+
+# -----------------------------
+# IAR EWARM artifacts
+# -----------------------------
+*.dep
+*.ewd
+*.pbi
+*.pbi.cout
+*.pbd
+*.browse
+
+EWARM/**/Obj/
+EWARM/**/List/
+EWARM/**/Exe/
+EWARM/settings/
+
+# -----------------------------
+# Optional local release staging
+# Keep release binaries out of source history by default.
+# Upload Board_Manager.exe via GitHub Releases assets.
+# -----------------------------
+release/
+dist/
+build/
+
